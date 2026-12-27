@@ -1,22 +1,28 @@
-# GTAV Cheyanne 夏安
+# Cheyanne for GTA V Enhanced
 
-适用于 GTA V Enhanced 故事模式的附加角色，模型名为 `cheyanne`。
+Cheyanne is an add-on ped for Story Mode. The skirt uses GTA V's native cloth physics.
 
-请从 [Releases](https://github.com/bftdhyuii/GTAV-Cheyanne/releases) 下载带有 Enhanced 版本号的 ZIP。GitHub 自动生成的源码压缩包不含完整 DLC。
+[Download Cheyanne 1.0](https://github.com/hihungryimmom/GTAV-Cheyanne/releases/download/1.0/GTAV-Cheyanne.zip) · 218 MiB
 
-## 安装与更新
+## Installation
 
-1. 退出游戏。已有旧版时，先将原来的 `cheyanne/dlc.rpf` 备份到游戏目录外。
-2. 把 ZIP 内的 `mods` 合并到游戏根目录，确认文件位于 `mods/update/x64/dlcpacks/cheyanne/dlc.rpf`。
-3. 首次安装需配置支持 Enhanced 的 mods 加载环境。在 mods 副本的 `update/update.rpf/common/data/dlclist.xml` 中检查 Paths，缺少时添加一行 `<Item>dlcpacks:/cheyanne/</Item>`。更新时保留原有条目，避免重复。
-4. 进入故事模式，用支持附加角色的训练器加载 `cheyanne`。本包沿用 GTA 原生裙摆布料，旧版裙骨驱动应保持禁用。
+You'll need a working `mods` folder for GTA V Enhanced and a trainer that can load custom ped models.
 
-回退时退出游戏，恢复备份。首次安装后如需卸载，移除本包的目录及新增的 dlclist 条目。
+1. Close the game and extract the ZIP into the game directory. Check that the file is at `mods/update/x64/dlcpacks/cheyanne/dlc.rpf`.
+2. Open `mods/update/update.rpf` in your RPF editor. In `common/data/dlclist.xml`, add this entry inside `<Paths>` and save the archive.
 
-## v0.1.0-rc.1
+   ```xml
+   <Item>dlcpacks:/cheyanne/</Item>
+   ```
 
-- 删除衬衫两侧残留的袖标网格，清理外套槽，保留无背包造型。
-- 将右腿前外侧的安全裤局部内收最多约 8 毫米，减少安全裤穿出裙面的情况。
-- 仅保留一条裙子，沿用现有原生布料及碰撞设置。
+3. Start Story Mode and use your trainer to switch to `cheyanne`.
 
-已在 Durty Cloth Tool 中检查袖标和右侧静态预览。尚未完成 GTA 内连续待机、走跑、急停和下蹲复测，动态穿模仍需实机确认。
+If you're updating an existing installation, replace `dlc.rpf` and keep the existing list entry. Disable any older Cheyanne skirt physics script.
+
+## Uninstall
+
+Remove the `cheyanne` folder from `dlcpacks` and delete its entry from `dlclist.xml`.
+
+## Mod files
+
+[`ped/stream`](ped/stream) contains the model, textures and cloth data. The skirt mesh and cloth are the `lowr_000_u.ydd` and `lowr_000_u.yld` pair. [`ped/peds.meta`](ped/peds.meta) defines the ped, and [`dlc/`](dlc) contains the DLC manifests.

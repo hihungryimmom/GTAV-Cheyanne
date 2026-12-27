@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SSetupData>
+  <deviceName>dlc_cheyanne</deviceName>
+  <datFile>content.xml</datFile>
+  <timeStamp>09/09/2017 10:24:17</timeStamp>
+  <nameHash>cheyanne</nameHash>
+  <contentChangeSetGroups>
+    <Item>
+      <NameHash>GROUP_STARTUP</NameHash>
+      <ContentChangeSets>
+        <Item>cheyanne_AUTOGEN</Item>
+      </ContentChangeSets>
+    </Item>
+  </contentChangeSetGroups>
+  <type>EXTRACONTENT_COMPAT_PACK</type>
+  <order value="13" />
+</SSetupData>

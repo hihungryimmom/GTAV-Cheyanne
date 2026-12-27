@@ -1,0 +1,6 @@
+*.rpf
+*.zip
+*.7z
+*.blend[0-9]*
+Thumbs.db
+.DS_Store
